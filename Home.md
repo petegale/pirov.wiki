@@ -8,3 +8,11 @@ Sadly, I don't think browser based interaction will do it for anyone.
 I think that for coarse control keyboard might be fine, but for fine positioning especially hover / hold type situations I think analogue control will be needed.
 
 Might be interesting to see how a flight control model might work - question would be whether this could be managed from purely inertial inputs.
+
+Random links:
+
+https://github.com/resin-io-projects/simple-server-node
+https://www.raspberrypi.org/forums/viewtopic.php?f=26&t=31003
+http://www.gamepadjs.com/
+http://scottlobdell.me/2015/09/creating-touch-controlled-joystick-html5/
+http://timmywil.github.io/jquery.onoff/
