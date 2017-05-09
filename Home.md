@@ -11,8 +11,9 @@ Might be interesting to see how a flight control model might work - question wou
 
 Random links:
 
-https://github.com/resin-io-projects/simple-server-node
-https://www.raspberrypi.org/forums/viewtopic.php?f=26&t=31003
-http://www.gamepadjs.com/
-http://scottlobdell.me/2015/09/creating-touch-controlled-joystick-html5/
-http://timmywil.github.io/jquery.onoff/
+* https://github.com/resin-io-projects/simple-server-node
+* https://www.raspberrypi.org/forums/viewtopic.php?f=26&t=31003
+* http://www.gamepadjs.com/
+* http://scottlobdell.me/2015/09/creating-touch-controlled-joystick-html5/
+* https://www.npmjs.com/package/raspberry-pi-mjpeg-server
+* http://timmywil.github.io/jquery.onoff/
